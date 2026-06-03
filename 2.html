@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image 2 and 3 - Lists</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 40px;
+            color: #000;
+        }
+        .yellow-bar {
+            background-color: #ffe599;
+            text-align: center;
+            padding: 10px;
+            font-size: 24px;
+            font-weight: bold;
+            font-style: italic;
+            text-transform: uppercase;
+            text-decoration: underline;
+            margin-top: 20px;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+        ul {
+            font-size: 18px;
+            line-height: 1.6;
+            list-style-type: disc; /* Black dot bullets */
+        }
+        /* Sub-list (Level 2): Circle style */
+        ul ul {
+            list-style-type: circle; /* Empty circle bullets */
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+        /* Sub-list (Level 3): Square style */
+        ul ul ul {
+            list-style-type: square; /* Filled square bullets */
+        }
+        .section-container {
+            margin-bottom: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="section-container">
+        <div class="yellow-bar">
+            Image 2:
+        </div>
+
+        <ul>
+            <li>Apple</li>
+            <li>Banana</li>
+            <li>Grapes</li>
+            <li>Mango</li>
+            <li>Papaya</li>
+        </ul>
+    </div>
+
+
+    <div class="section-container">
+        <div class="yellow-bar">
+            Image 3:
+        </div>
+
+        <ul>
+            <li>
+                Fruit
+                <ul>
+                    <li>Bananas</li>
+                    <li>Apples</li>
+                    <ul>
+                        <li>Green</li>
+                        <li>Red</li>
+                    </ul>
+                    <li>Pears</li>
+                </ul>
+            </li>
+            <li>Vegetables</li>
+            <li>Meat</li>
+        </ul>
+    </div>
+
+</body>
+</html>
